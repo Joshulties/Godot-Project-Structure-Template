@@ -1,0 +1,1 @@
+Sprites (.png, .jpeg, or any other image type files) are stored here in their respective folder paths for better organization.

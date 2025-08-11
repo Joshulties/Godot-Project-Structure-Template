@@ -1,0 +1,11 @@
+## Class scripts
+	class_actor.gd
+	class_enemy.gd
+	class_interactable.gd
+	class_object.gd
+	class_state.gd
+	etc.
+
+## Helper scripts
+	save_game.gd
+	

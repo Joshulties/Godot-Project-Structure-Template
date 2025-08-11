@@ -1,0 +1,1 @@
+Style theme files (.res, .tres) that change the look of Control-extended nodes (such as buttons, sliders, etc.)

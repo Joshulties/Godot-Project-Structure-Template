@@ -1,0 +1,3 @@
+Dialog text files (.json, .txt, etc.)
+
+Additionally, if using a dialog manager addon, Godot resource files (.res, .tres) will also belong here.
