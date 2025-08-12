@@ -16,4 +16,4 @@ While this repository was made for personal use, it is available to anyone who w
 
 2. Select `Download ZIP`.
 
-Alternatively, you can clone this repo and store your game's files on Github for version control.
+Alternatively, you can click `Use this template` and keep a private repository of your project files on GitHub.
